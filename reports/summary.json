@@ -1,0 +1,46 @@
+{
+  "mode": "full",
+  "backend": "cpp17",
+  "cpp_available": true,
+  "elapsed_seconds": 70.96,
+  "n_seeds": 12,
+  "n_paths_per_seed": 6000,
+  "exp1": {
+    "qp_social_cost": 14628.191701805725,
+    "methods": {
+      "Undamped Fixed-Point (\u03c9=1.0)": {
+        "iters": 16,
+        "final_res": 6.938006755774495e-05,
+        "fwt_gap_pct": -1.8469848775225284e-05
+      },
+      "Aggressive Fixed-Point (\u03c9=0.75)": {
+        "iters": 16,
+        "final_res": 7.418660797497978e-05,
+        "fwt_gap_pct": -1.482981027732377e-05
+      },
+      "Damped Picard (\u03c9=0.25)": {
+        "iters": 52,
+        "final_res": 8.198036529449837e-05,
+        "fwt_gap_pct": -4.91790593032916e-05
+      },
+      "Fictitious Play (1/(k+3))": {
+        "iters": 117,
+        "final_res": 9.652358193079635e-05,
+        "fwt_gap_pct": -0.00018723937262351276
+      }
+    }
+  },
+  "exp2": {
+    "scenarios": 5
+  },
+  "exp3": {
+    "vol_scales": 4
+  },
+  "exp4": {
+    "cap_regimes": 3
+  },
+  "exp5": {
+    "max_speedup": 575.2277956842357,
+    "backend": "cpp17"
+  }
+}
